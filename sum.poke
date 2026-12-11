@@ -1,0 +1,16 @@
+# Example 1: Sum 1 through N
+# Input: one nonnegative integer, such as 5
+# Expected output for 5: 15
+LISTEN PIKA
+CATCH EEVEE, 0
+CATCH MEW, 1
+CATCH SNOR, 0
+loop:
+BATTLE PIKA, SNOR
+VICTORY done
+EVOLVE EEVEE, EEVEE, PIKA
+DEVOLVE PIKA, PIKA, MEW
+FLY loop
+done:
+ROAR EEVEE
+RETREAT
